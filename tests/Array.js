@@ -228,7 +228,8 @@ function palindrom(){
     }
 }
 palindrom();
-//15  SwappingTwonumber
+//15  
+
 function SwappingTwoNwithoutThirdvar(){
     let a=10;
     let b=20;
@@ -279,3 +280,155 @@ function PrimeNumber(){
     }
 }
 PrimeNumber();
+
+//18  ReverseString  const str = 'Hello good evening';
+function ReverseString(){
+  const str = 'Hello good evening';
+  let reversed=' ';
+  for(let i=str.length -1;i>=0;i--){
+        reversed=reversed+str[i]
+  }
+  return reversed;
+}
+console.log(ReverseString());
+
+//19 Reverse words in a string
+function Reversewords(){
+    const str = 'Hello good evening';
+    let words=str.split(' ');
+    let reversed= ' '
+    for(let i=words.length-1 ;i>=0;i --){
+            reversed=reversed+ words[i]+' ';
+    }
+    return reversed
+}
+console.log(Reversewords());
+//20FirstCharOfEachWord
+function FirstCharOfEachWord(){
+     const str = 'Hello good evening';
+     let words= str.split(' ');
+     let result=' '
+     for(let i=0;i<words.length;i++){
+            result=result +words[i][0]
+     }
+     console.log(result);
+}
+FirstCharOfEachWord();
+
+//21 LastCharOfEachWord
+function LastCharOfEachWord(){
+ const str = 'Hello good evening';
+    let words= str.split(' ');
+    let result=' ';
+    for(let i=0;i<words.length;i++){
+        result=result+words[i][words[i].length-1]
+    }
+     console.log(result);
+}
+
+LastCharOfEachWord();
+//22 reverseEachWord
+function reverseEachWord(){
+    const str = 'Hello good evening';
+    let words= str.split(' ');
+    let result=' ';
+    for(let i=0;i<words.length;i++){
+        let rev=' '
+        for(let j=words[i].length-1;j>=0;j--){
+              rev=rev+ words[i][j]
+
+        }
+        result=result+rev+ ' ';
+    }
+    console.log(result);
+}
+reverseEachWord();
+
+//23 RemoveSpecialCharacters  const input = 'Hello@World#2025!Java$Programming%';
+function  RemoveSpecialCharacters(){
+    const input = 'Hello@World#2025!Java$Programming%'; 
+    let result = ' ';
+    for(let i=0;i<input.length;i++){
+        let ch=input[i];
+        if(  (ch>='A' && ch<='Z') || (ch>='a' && ch<='z')|| (ch>='0' && ch<='9')     ){
+            result=result +ch;
+
+        }
+
+    }
+   
+     console.log(result);
+}
+RemoveSpecialCharacters();
+//24 MoveZeroToLeftSide  const inputseq = [1, 2, 0, 5, 4, 6, 0, 2, 0, 0, 7];
+function MoveZeroToLeftSide(){
+    const inputseq = [1, 2, 0, 5, 4, 6, 0, 2, 0, 0, 7];
+    let result=[];
+    for(let i=0;i<inputseq.length;i++){
+         if(inputseq[i]===0){
+            result.push(inputseq[i]);
+         }
+    }
+    for(let i=0;i<inputseq.length;i++){
+         if(inputseq[i]!==0){
+            result.push(inputseq[i]);
+         }
+    }
+    console.log(result);
+}
+MoveZeroToLeftSide();
+//25. MoveZeroToRightSide
+function  MoveZeroToRightSide(){
+    const inputseq = [1, 2, 0, 5, 4, 6, 0, 2, 0, 0, 7];
+     let result=[];
+     for(let i=0;i<inputseq.length;i++){
+          if(inputseq[i]!==0){
+            result.push(inputseq[i])
+          }
+     }
+     for(let i=0;i<inputseq.length;i++){
+          if(inputseq[i]===0){
+            result.push(inputseq[i])
+          }
+     }
+     
+     console.log(result);
+}
+MoveZeroToRightSide();
+//26.Consecutive repeating characters  const s1 = 'aaabbbcccdddaaa';
+function consecutiveRepeatingCharacters(){
+     const s1 = 'aaabbbcccdddaaa';
+     let count=1;
+     for(let i=0;i<s1.length;i++){
+        if(s1[i]===s1[i+1]){
+            count++;
+        }else{
+            console.log(s1[i]+count);
+            count=1;
+        }
+
+     }
+}
+consecutiveRepeatingCharacters();
+//27. RemovDuplicatechar const str = 'ZeennsarTechZenn';
+
+function RemoveDuplicate(){
+    const str = 'ZeennsarTechZenn';
+    let result= '';
+    for(let i=0;i<str.length;i++){
+        let isDuplicate=false;
+        for(let j=0;j<str.length;j++){
+                if(str[i]===result[j]){
+                    isDuplicate=true;
+                    break
+
+                }
+        }
+     if(!isDuplicate){
+        result=result+str[i]
+    }
+    }
+    
+    console.log(result);
+}
+RemoveDuplicate();
